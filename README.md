@@ -10,5 +10,5 @@ I'm an IT student at 1337 um6p rabat & content creator. 😃
 > Life is a game,  
 > winning is everything.
 
-## 📫 How to reach me
+## 📫 let's connect
 - [Linkedin](https://www.linkedin.com/in/mouadisfree/)
