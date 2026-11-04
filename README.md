@@ -7,7 +7,6 @@ I'm an IT student at 1337 um6p rabat & content creator. 😃
 
 ## ⚡ Philosophy
 
-> Life is a game,  
 > winning is everything.
 
 ## 📫 let's connect
